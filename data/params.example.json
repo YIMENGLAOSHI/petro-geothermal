@@ -1,0 +1,27 @@
+{
+  "_note": "参数区间取自公开文献(见 sources);模型简化,非全流程;结论为量级示意。",
+  "_benchmark": "雄安/天津地热供暖已规模化(数字待核)",
+  "_ranges": [
+    "well_capex",
+    "flow_lps",
+    "delta_t"
+  ],
+  "unit": "EUR/MWh_th",
+  "seed": 20261214,
+  "n_monte": 5000,
+  "well_capex": {
+    "min": 1000000.0,
+    "max": 4000000.0
+  },
+  "flow_lps": {
+    "min": 20,
+    "max": 80
+  },
+  "delta_t": {
+    "min": 40,
+    "max": 80
+  },
+  "af": 0.1,
+  "cf": 0.8,
+  "opex_eur_per_mwh": 6
+}
